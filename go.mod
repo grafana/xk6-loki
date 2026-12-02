@@ -11,7 +11,7 @@ require (
 	github.com/grafana/sobek v0.0.0-20250320150027-203dc85b6d98
 	github.com/mailru/easyjson v0.9.0
 	github.com/prometheus/common v0.74.0
-	github.com/sirupsen/logrus v1.9.4
+	github.com/sirupsen/logrus v1.10.2
 	go.k6.io/k6 v0.59.0
 )
 
